@@ -1,6 +1,6 @@
 cask "thoughts" do
-  version "1.5"
-  sha256 "0987bfbb886303842a72b98d1fd90ed4b5bf3dcc15489c90f53aa3d8883ccb95"
+  version "1.6"
+  sha256 "3b649788eb9e40d05d341ab62407a2cb85ee403fa85d8d8c1c273f7d1bb4a922"
 
   url "https://github.com/alxxeu/Thoughts/releases/download/v#{version}/Thoughts-#{version}.dmg"
   name "Thoughts"
